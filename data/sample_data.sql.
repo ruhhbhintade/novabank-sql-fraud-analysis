@@ -1,0 +1,44 @@
+-- NovaBank Sample Data
+-- Simulated data for banking transaction and fraud analysis
+
+-- 1. Customers
+INSERT INTO customers VALUES
+(101, 'Rahul', 'Sharma', 'Pune'),
+(102, 'Priya', 'Patil', 'Mumbai'),
+(103, 'Amit', 'Verma', 'Delhi'),
+(104, 'Sneha', 'Joshi', 'Pune'),
+(105, 'Karan', 'Mehta', 'Bangalore');
+
+-- 2. Accounts
+INSERT INTO accounts VALUES
+(1001, 101, 'Savings', 25000, 'Active', '2025-01-15'),
+(1002, 102, 'Current', 75000, 'Active', '2025-02-10'),
+(1003, 103, 'Savings', 12000, 'Active', '2025-03-05'),
+(1004, 104, 'Savings', 50000, 'Inactive', '2025-04-20'),
+(1005, 105, 'Current', 90000, 'Active', '2025-05-12');
+
+-- 3. Merchants
+INSERT INTO merchants VALUES
+(201, 'QuickMart', 'Retail', 'Pune'),
+(202, 'TechZone', 'Electronics', 'Mumbai'),
+(203, 'FoodHub', 'Food', 'Delhi'),
+(204, 'TravelWorld', 'Travel', 'Bangalore'),
+(205, 'CashPoint', 'ATM', 'Pune');
+
+-- 4. Transactions
+INSERT INTO transactions VALUES
+(3001, 1001, 201, 'Purchase', 1500, '2026-11-01 09:00:00', 'Success', 'Card'),
+(3002, 1001, 203, 'Purchase', 800, '2026-11-01 10:00:00', 'Success', 'UPI'),
+(3003, 1002, 202, 'Purchase', 45000, '2026-11-02 11:30:00', 'Success', 'Card'),
+(3004, 1003, 201, 'Purchase', 1200, '2026-11-02 12:00:00', 'Success', 'UPI'),
+(3005, 1004, 204, 'Purchase', 30000, '2026-11-03 14:00:00', 'Success', 'Card'),
+(3006, 1005, 205, 'Withdrawal', 10000, '2026-11-03 15:00:00', 'Success', 'ATM'),
+(3007, 1001, 202, 'Purchase', 48000, '2026-11-04 01:00:00', 'Success', 'Card'),
+(3008, 1002, 201, 'Purchase', 2000, '2026-11-04 10:00:00', 'Success', 'UPI'),
+(3009, 1003, 203, 'Purchase', 900, '2026-11-05 13:00:00', 'Success', 'UPI'),
+(3010, 1005, 204, 'Purchase', 55000, '2026-11-05 02:00:00', 'Success', 'Card'),
+(3011, 1001, 205, 'Withdrawal', 5000, '2026-11-06 16:00:00', 'Success', 'ATM'),
+(3012, 1002, 202, 'Purchase', 47000, '2026-11-06 01:30:00', 'Success', 'Card'),
+(3013, 1003, 201, 'Purchase', 1800, '2026-11-07 09:00:00', 'Failed', 'UPI'),
+(3014, 1004, 203, 'Purchase', 2500, '2026-11-07 11:00:00', 'Success', 'UPI'),
+(3015, 1005, 202, 'Purchase', 60000, '2026-11-08 02:30:00', 'Success', 'Card');
